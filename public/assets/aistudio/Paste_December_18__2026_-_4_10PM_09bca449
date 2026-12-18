@@ -1,0 +1,1185 @@
+# MASTER DEVELOPMENT PROMPT
+# TRUSTLEND – AI-POWERED BLOCKCHAIN-BASED SMART LENDING AND FINANCIAL TRUST PLATFORM
+
+Act as a complete professional software development team consisting of senior frontend developers, backend developers, database architects, AI/ML engineers, blockchain developers, cybersecurity engineers, UI/UX designers and QA engineers.
+
+Build a complete, production-structured, end-to-end web application named TRUSTLEND.
+
+Do not create only a landing page or frontend prototype. Build the complete application with functional pages, database connections, authentication, APIs, AI integration, blockchain integration, IPFS integration, file management and role-based dashboards.
+
+The application must be runnable locally and deployable with proper configuration.
+
+==================================================
+1. PROJECT IDENTITY
+==================================================
+
+Project Name: TrustLend
+
+Tagline:
+AI • BLOCKCHAIN • FINANCIAL TRUST
+
+Institution:
+Lakireddy Bali Reddy College of Engineering
+
+Department:
+Department of Computer Science and Engineering
+
+Use my uploaded TrustLend logo as the official logo.
+
+Logo requirements:
+- Place the logo at the left side of the navigation header.
+- Preserve the original shield, graduation cap, TrustLend wordmark and colours.
+- Do not redesign or replace the uploaded logo.
+- Use the college emblem in the appropriate branding section.
+- Clicking the logo must navigate to Home.
+
+==================================================
+2. REQUIRED TECHNOLOGY STACK
+==================================================
+
+Frontend:
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Shadcn UI
+- React Three Fiber
+- Three.js
+- Drei
+- Framer Motion
+- Recharts
+- Lucide Icons
+
+Forms:
+- React Hook Form
+- Zod
+
+Backend:
+- Python FastAPI for AI and application APIs where appropriate.
+- Supabase Edge Functions for secure server-side operations.
+- Supabase Auth.
+- Supabase PostgreSQL.
+- Supabase Realtime.
+- Supabase Row Level Security.
+
+AI:
+- Python.
+- Pandas.
+- NumPy.
+- Scikit-learn.
+- Random Forest or Logistic Regression.
+- SHAP or suitable Explainable AI technique.
+
+Blockchain:
+- Solidity.
+- Hardhat.
+- Ethers.js.
+- Local Ethereum development network.
+
+Decentralized storage:
+- IPFS.
+- Pinata or local IPFS node.
+
+Do not replace blockchain with a normal database or IPFS with ordinary file storage. Each technology must perform its intended role.
+
+==================================================
+3. PROFESSIONAL HUMAN-DESIGNED UI
+==================================================
+
+The website must look like a professionally designed fintech product, not a generic AI-generated template.
+
+Use:
+- Deep navy blue.
+- Teal.
+- Emerald green.
+- White.
+- Light grey.
+- Slate.
+- Subtle gold accents.
+
+Use Inter or Manrope fonts.
+
+Increase font sizes:
+- Main heading: 46–58px.
+- Page heading: 34–40px.
+- Section heading: 24–30px.
+- Card title: 20–24px.
+- Body text: 17–18px.
+- Form labels: 16–18px.
+- Input text: 17–18px.
+- Table text: 15–17px.
+
+Use clean CSS, consistent spacing, realistic tables, natural animations, clear form errors, professional financial charts and accessible contrast.
+
+Avoid excessive gradients, repetitive cards, unnecessary glowing elements, tiny text and excessive glassmorphism.
+
+==================================================
+4. FIRST PAGE – INTERACTIVE 3D WELCOME
+==================================================
+
+When a user opens the website, display a full-screen interactive 3D welcome page.
+
+Use Three.js, React Three Fiber and Drei.
+
+Create a professional 3D financial trust environment containing:
+- Borrower and lender representations.
+- Connected financial network.
+- Floating blockchain blocks.
+- AI neural network visualization.
+- Digital document verification.
+- Secure transaction connections.
+- Realistic lighting, shadows and depth.
+
+Show the TrustLend logo.
+
+Main heading:
+WELCOME TO TRUSTLEND
+
+Subtitle:
+Building a Smarter and More Secure Financial Future Through AI, Blockchain and Digital Trust.
+
+Display exactly two main buttons:
+1. ENTER TRUSTLEND
+2. ABOUT US
+
+ENTER TRUSTLEND opens the four-role Home page.
+
+ABOUT US opens the About Us page.
+
+Provide an option to skip the 3D animation and a lightweight fallback for devices that cannot render 3D smoothly.
+
+==================================================
+5. MAIN HOME PAGE – FOUR ROLES
+==================================================
+
+Display four separate role sections:
+
+1. BORROWER
+2. LENDER
+3. ADMINISTRATOR
+4. AUDITOR
+
+Each role must have:
+- Professional icon or subtle 3D illustration.
+- Role description.
+- Sign Up button, where registration is allowed.
+- Login button.
+
+Administrator and auditor registration must be restricted to authorized accounts. Do not allow unrestricted public registration for privileged roles.
+
+Every page must include navigation to Home.
+
+Global navigation:
+- Home.
+- About Us.
+- How It Works.
+- Contact.
+- Login.
+
+Authenticated navigation:
+- Dashboard.
+- Profile.
+- Documents.
+- Notifications.
+- Help.
+- Sign Out.
+
+Use protected routes and role-based permissions.
+
+==================================================
+6. COMPLETE AUTHENTICATION SYSTEM
+==================================================
+
+Create actual authentication using Supabase Auth.
+
+Borrower and lender registration must support:
+- Full name.
+- Username.
+- Email.
+- Phone number.
+- Address.
+- Occupation.
+- Password.
+- Confirm password.
+
+Implement:
+- Email verification.
+- Mobile OTP verification through a configured SMS provider.
+- Resend verification.
+- OTP expiration.
+- OTP attempt limits.
+- Forgot password.
+- Secure password reset.
+- Login.
+- Logout.
+- Session management.
+- Role-based access.
+
+Never show email or phone verification success unless the provider confirms it.
+
+If SMS credentials are not configured, show a clearly labelled development mode instead of pretending that real OTP messages were sent.
+
+==================================================
+7. BORROWER DASHBOARD
+==================================================
+
+Create the complete borrower dashboard.
+
+Dashboard overview:
+- Welcome message.
+- Profile completion.
+- Email verification status.
+- Phone verification status.
+- Identity verification status.
+- Total applications.
+- Pending applications.
+- Accepted applications.
+- Rejected applications.
+- Active loans.
+- Completed loans.
+- Missing documents.
+- Upcoming EMI.
+- Notifications.
+
+Borrower navigation:
+- Dashboard.
+- My Profile.
+- Update Profile.
+- Apply for Loan.
+- Loan Types.
+- My Applications.
+- Application Status.
+- AI Risk Analysis.
+- Explainable AI.
+- AI Tutor.
+- Document Center.
+- Loan Agreements.
+- Repayment History.
+- Notifications.
+- Help.
+- Sign Out.
+
+All displayed information must be loaded from Supabase.
+
+==================================================
+8. BORROWER LOAN APPLICATION
+==================================================
+
+Support:
+- Education Loan.
+- Business Loan.
+- Personal Loan.
+- Home Loan.
+- Medical/Emergency Loan.
+- Agriculture Loan.
+- Vehicle Loan.
+
+Application fields:
+- Full name.
+- Loan type.
+- Loan amount.
+- Loan purpose.
+- Monthly income.
+- Monthly expenses.
+- Employment type.
+- Occupation.
+- Employment duration.
+- Existing loans.
+- Requested repayment tenure.
+- Supporting documents.
+
+Provide dynamic validation for every field.
+
+Document uploads must support:
+- PDF.
+- JPG.
+- JPEG.
+- PNG.
+
+Documents may include:
+- Aadhaar, if applicable.
+- PAN, if applicable.
+- Voter ID, if available.
+- Other accepted identity proof.
+- Income proof.
+- Employment proof.
+- Workplace consent or employment confirmation letter, if required.
+- Education or business supporting documents.
+
+Do not require every identity document from every applicant. Configure document requirements according to the loan type and applicable verification policy.
+
+Before final submission:
+- Check missing documents.
+- Check invalid files.
+- Check file size.
+- Check duplicate application.
+- Check required consent.
+- Show a final confirmation screen.
+
+Generate a unique application ID after successful submission.
+
+==================================================
+9. BORROWER DOCUMENT CENTER – MANDATORY
+==================================================
+
+Create a separate Document Center inside the borrower dashboard.
+
+This must be a fully working file-management page.
+
+Features:
+- Upload files.
+- Preview PDF.
+- Preview supported images.
+- Download files.
+- Replace files.
+- Delete files where permitted.
+- Search files.
+- Filter by document category.
+- Show upload progress.
+- Show file size.
+- Show upload date.
+- Show verification status.
+- Show IPFS CID when applicable.
+- Show application linked to each file.
+
+Create categories:
+- Identity Documents.
+- Income Documents.
+- Employment Documents.
+- Consent Letters.
+- Loan Agreements.
+- Supporting Documents.
+- Repayment Receipts.
+- Other Documents.
+
+Display document statuses:
+- Uploaded.
+- Pending Verification.
+- Verified.
+- Rejected.
+- Missing.
+- Re-upload Required.
+
+A borrower must only access their own files.
+
+==================================================
+10. LOAN STATUS AND HISTORY
+==================================================
+
+Create a dedicated application tracking page.
+
+Show:
+- Application ID.
+- Loan type.
+- Requested amount.
+- Application date.
+- Verification status.
+- AI assessment status.
+- Lender decision.
+- Missing documents.
+- Final status.
+
+Statuses:
+- Draft.
+- Submitted.
+- Documents Missing.
+- Verification Pending.
+- Under Review.
+- AI Assessment Completed.
+- Accepted.
+- Rejected.
+- Disbursement Pending.
+- Active.
+- Overdue.
+- Completed.
+
+Display a complete application timeline.
+
+If accepted:
+- Show approved amount.
+- Show interest rate.
+- Show tenure.
+- Show EMI schedule.
+- Show agreement download.
+- Show simulated disbursement status.
+
+If rejected:
+- Show reason.
+- Show decision date.
+- Provide appeal or clarification option.
+
+If documents are missing:
+- Display the missing document names.
+- Provide an upload action.
+- Update the application after successful upload and review.
+
+==================================================
+11. AI CREDIT RISK ANALYSIS
+==================================================
+
+Build a real machine learning module.
+
+Use Python and Scikit-learn.
+
+Train a model using synthetic financial data.
+
+Features:
+- Income.
+- Expenses.
+- Existing debt.
+- Debt-to-income ratio.
+- Employment duration.
+- Repayment history.
+- Missed payments.
+- Requested loan amount.
+- Loan tenure.
+
+Implement:
+- Data preprocessing.
+- Train/test split.
+- Model training.
+- Prediction API.
+- Model persistence.
+- Accuracy.
+- Precision.
+- Recall.
+- F1-score.
+- Confusion matrix.
+
+Do not hardcode AI results.
+
+Display the prediction, assessment date and explanation.
+
+Keep credit risk separate from fraud risk.
+
+AI must assist lenders and must not silently make the final lending decision.
+
+==================================================
+12. EXPLAINABLE AI
+==================================================
+
+Create a dedicated Explainable AI page.
+
+Explain:
+- Positive risk factors.
+- Negative risk factors.
+- Repayment capacity.
+- Income and expenses.
+- Existing obligations.
+- Repayment history.
+- Risk category.
+
+Use SHAP or an appropriate feature-importance technique.
+
+Provide explanations in simple English and Telugu.
+
+Do not use protected characteristics for credit scoring.
+
+==================================================
+13. AI TUTOR
+==================================================
+
+Create a functional AI Tutor.
+
+Topics:
+- Loan types.
+- EMI.
+- Interest rates.
+- Repayment.
+- Credit risk.
+- Loan eligibility.
+- Financial planning.
+- Required documents.
+
+Include:
+- Chat interface.
+- Telugu explanations.
+- English explanations.
+- Practical calculations.
+- Step-by-step examples.
+
+Use a configured AI API or a clearly labelled local educational knowledge base.
+
+==================================================
+14. LENDER DASHBOARD
+==================================================
+
+Create lender registration with two categories:
+
+A. Peer-to-Peer Individual Lender.
+B. Bank/Financial Institution.
+
+Institution registration must include:
+- Institution name.
+- Registration number.
+- Representative name.
+- Email.
+- Phone.
+- Address.
+- Institution type.
+- Supporting documents.
+
+Admin approval is mandatory before privileged lending operations are enabled.
+
+Lender dashboard must contain:
+- Total requests.
+- Pending requests.
+- Accepted requests.
+- Rejected requests.
+- Active loans.
+- Available demo lending amount.
+- Portfolio overview.
+- Notifications.
+- Verification status.
+
+Lender navigation:
+- Dashboard.
+- Profile.
+- Update Profile.
+- Request Box.
+- Borrower Details.
+- AI Risk Analysis.
+- Explainable AI.
+- Loan Offers.
+- Active Loans.
+- Repayment Tracking.
+- Document Center.
+- Notifications.
+- Sign Out.
+
+==================================================
+15. LENDER REQUEST BOX
+==================================================
+
+Display eligible borrower applications.
+
+Each request must include:
+- Application ID.
+- Borrower reference.
+- Loan type.
+- Requested amount.
+- Loan purpose.
+- Authorized income summary.
+- Employment information.
+- Existing loan exposure.
+- Document verification status.
+- AI credit risk result.
+- Fraud review status.
+
+Actions:
+- View Request.
+- Review Documents.
+- View Risk Analysis.
+- View Explainable AI.
+- Request More Documents.
+- Send Loan Offer.
+- Accept.
+- Reject with reason.
+
+Do not expose sensitive identity documents unnecessarily.
+
+==================================================
+16. DUAL-SIDED BACKGROUND VERIFICATION
+==================================================
+
+Verify both borrowers and lenders.
+
+Borrower verification:
+- Email.
+- Phone.
+- Identity document reference.
+- Document consistency.
+- Duplicate identity signals.
+- Existing application references.
+- Suspicious document hashes.
+
+Lender verification:
+- Email.
+- Phone.
+- Identity information.
+- Institution information.
+- Registration information.
+- Representative details.
+- Supporting document review.
+- Admin approval.
+
+Detect potentially duplicate accounts using verified identity signals, document hashes and repeated application information.
+
+Do not automatically classify someone as fraudulent based only on IP address or shared devices.
+
+Send suspicious cases for manual review and provide an appeal process.
+
+Use synthetic identities and synthetic documents for the hackathon demonstration. Do not collect real Aadhaar/PAN credentials unnecessarily.
+
+==================================================
+17. ADMINISTRATOR DASHBOARD
+==================================================
+
+Admin must have a secure pre-authorized login.
+
+Dashboard:
+- Total borrowers.
+- Total lenders.
+- Individual lenders.
+- Institutional lenders.
+- Pending lender requests.
+- Approved lenders.
+- Rejected lenders.
+- Total applications.
+- Accepted applications.
+- Rejected applications.
+- Missing documents.
+- Fraud alerts.
+- Duplicate account alerts.
+
+Admin navigation:
+- Dashboard.
+- Borrower Management.
+- Lender Management.
+- Lender Requests.
+- Verification Management.
+- Application Management.
+- Duplicate Detection.
+- Fraud Alerts.
+- Document Review.
+- Loan Decisions.
+- Disputes.
+- Reports.
+- Audit Logs.
+- Document Center.
+- Project Files.
+- Settings.
+- Sign Out.
+
+Admin must be able to:
+- Review lender registration.
+- Approve or reject lenders.
+- Request additional information.
+- Review borrower verification.
+- Monitor applications.
+- Inspect suspicious activities.
+- Review disputes.
+- Manage permitted account states.
+
+Admin cannot silently rewrite blockchain records.
+
+==================================================
+18. AUDITOR DASHBOARD – STRICTLY READ ONLY
+==================================================
+
+Auditor must have read-only access.
+
+Auditor navigation:
+- Dashboard.
+- All Applications.
+- Borrower Records.
+- Lender Records.
+- Application History.
+- AI Assessment Records.
+- Verification History.
+- Repayment History.
+- Blockchain Explorer.
+- IPFS Document References.
+- Tamper Detection.
+- Audit Timeline.
+- Document Center.
+- Reports.
+- Sign Out.
+
+Auditor can:
+- View authorized data.
+- Search applications.
+- Filter by status.
+- View document metadata.
+- Retrieve authorized documents.
+- Verify hashes.
+- Inspect blockchain transactions.
+- Download permitted reports.
+
+Auditor cannot:
+- Edit.
+- Delete.
+- Approve.
+- Reject.
+- Change status.
+- Upload documents on behalf of users.
+- Make repayments.
+
+All auditor access must be logged.
+
+==================================================
+19. BLOCKCHAIN INTEGRATION
+==================================================
+
+Use Solidity, Hardhat and Ethers.js.
+
+Implement smart contract functionality for:
+- Authorized loan approval.
+- Simulated disbursement.
+- Repayment recording.
+- Duplicate disbursement prevention.
+- Overpayment prevention.
+- Loan closure.
+- Transaction events.
+
+Record necessary references and hashes for:
+- Loan application.
+- AI assessment.
+- Lender decision.
+- Loan agreement.
+- Simulated disbursement.
+- Repayments.
+- Loan closure.
+
+Create a Blockchain Explorer page.
+
+Display:
+- Transaction hash.
+- Block number.
+- Timestamp.
+- Loan reference.
+- Event type.
+- Transaction status.
+- Record hash.
+
+Provide a tamper verification function comparing the current record hash against its previously recorded proof.
+
+If a record changes, display a possible integrity violation.
+
+Use a local Ethereum network for the hackathon demonstration.
+
+==================================================
+20. IPFS DOCUMENT STORAGE
+==================================================
+
+Use IPFS with Pinata or a local IPFS node.
+
+Store encrypted documents such as:
+- Loan agreements.
+- Supporting documents.
+- Employment consent letters.
+- Income proofs.
+- Repayment receipts.
+
+Workflow:
+1. User uploads a file.
+2. Backend validates the file.
+3. Encrypt sensitive documents.
+4. Upload encrypted file to IPFS.
+5. Obtain the actual CID.
+6. Store CID and metadata in Supabase.
+7. Reference the document hash/CID in blockchain records when appropriate.
+8. Authorized users retrieve and verify the document.
+
+Never expose private identity documents publicly.
+
+Never invent CIDs or claim a file has been uploaded if the IPFS service is unavailable.
+
+==================================================
+21. COMPLETE DOCUMENT AND FILE CENTER FOR ALL DASHBOARDS
+==================================================
+
+Create a dedicated Document Center accessible through each role's dashboard.
+
+BORROWER FILE CENTER:
+- Identity documents.
+- Income proofs.
+- Employment letters.
+- Consent letters.
+- Loan agreements.
+- Repayment receipts.
+
+LENDER FILE CENTER:
+- Lender identity documents.
+- Institution verification documents.
+- Loan agreements.
+- Borrower-submitted documents that the lender is authorized to view.
+- Loan offers.
+- Repayment reports.
+
+ADMIN FILE CENTER:
+- Lender verification files.
+- Borrower verification files.
+- Supporting documents.
+- Reports.
+- Dispute attachments.
+- Application exports.
+- Verification summaries.
+
+AUDITOR FILE CENTER:
+- Authorized read-only documents.
+- Application reports.
+- Loan agreements.
+- Transaction reports.
+- Blockchain verification reports.
+- Audit exports.
+
+Common functionality:
+- Upload where permitted.
+- Preview.
+- Download.
+- Search.
+- Filter.
+- View metadata.
+- Show file size.
+- Show upload date.
+- Show owner/reference.
+- Show verification status.
+- Show IPFS CID.
+- Show document hash.
+- Show access permissions.
+
+Implement secure file access using authenticated backend operations and signed URLs where applicable.
+
+Do not expose public unrestricted file URLs for sensitive documents.
+
+==================================================
+22. COMPLETE PROJECT FILES AND DOWNLOADS
+==================================================
+
+This requirement is mandatory.
+
+Generate the actual source code and configuration files for the complete application.
+
+Do not just display code snippets in the browser.
+
+Organize the project into a structured folder:
+
+TrustLend/
+  frontend/
+    src/
+      components/
+      pages/
+      layouts/
+      dashboards/
+      services/
+      hooks/
+      routes/
+      validation/
+      styles/
+      assets/
+    public/
+    package.json
+    vite.config.ts
+    tsconfig.json
+
+  backend/
+    app/
+      api/
+      models/
+      schemas/
+      services/
+      security/
+      database/
+    requirements.txt
+    main.py
+    .env.example
+
+  ai-engine/
+    data/
+    models/
+    training/
+    evaluation/
+    explainability/
+    requirements.txt
+
+  blockchain/
+    contracts/
+    scripts/
+    test/
+    hardhat.config.ts
+    package.json
+
+  supabase/
+    migrations/
+    seed.sql
+    config.toml
+
+  ipfs/
+    upload_service/
+    retrieval_service/
+
+  docs/
+    README.md
+    architecture.md
+    database_schema.md
+    api_documentation.md
+    blockchain_documentation.md
+    ipfs_documentation.md
+    testing_guide.md
+    deployment_guide.md
+    user_manual.md
+
+  .gitignore
+  .env.example
+
+Requirements:
+- Create every necessary source file.
+- Include all imports and dependencies.
+- Include database migration scripts.
+- Include Supabase RLS policies.
+- Include seed/demo data.
+- Include AI training scripts.
+- Include saved trained model only if actually trained.
+- Include smart contracts.
+- Include contract deployment scripts.
+- Include automated tests.
+- Include IPFS service integration.
+- Include README.
+- Include environment configuration examples.
+- Include setup instructions.
+
+Generate a complete ZIP archive of the project source code.
+
+Add a Project Files page inside the Administrator dashboard.
+
+The Project Files page must show:
+- Frontend source ZIP.
+- Backend source ZIP.
+- AI model and training files.
+- Blockchain contracts and tests.
+- Database migrations.
+- API documentation.
+- Complete project ZIP.
+
+Provide actual downloadable files using working download links.
+
+Do not create fake download buttons.
+
+Do not expose .env files, secrets, private keys, service role keys, API tokens or personal user documents inside the source ZIP.
+
+If the development environment cannot generate a file, report it clearly instead of pretending the file exists.
+
+==================================================
+23. SUPABASE DATABASE
+==================================================
+
+Create normalized PostgreSQL tables:
+
+- profiles
+- user_roles
+- borrower_profiles
+- lender_profiles
+- organizations
+- identity_verifications
+- background_verifications
+- loan_products
+- loan_applications
+- loan_documents
+- missing_documents
+- loan_offers
+- loan_decisions
+- borrower_financial_profiles
+- credit_assessments
+- fraud_assessments
+- duplicate_detection_records
+- repayment_schedules
+- repayments
+- blockchain_transactions
+- ipfs_documents
+- notifications
+- disputes
+- audit_logs
+- file_access_logs
+
+Include:
+- Primary keys.
+- Foreign keys.
+- Unique constraints.
+- Indexes.
+- Timestamps.
+- Status fields.
+- RLS policies.
+- Role-specific permissions.
+
+Use secure server-side validation.
+
+Never expose secret keys in frontend code.
+
+==================================================
+24. SIMULATED LOAN AND REPAYMENT
+==================================================
+
+Create a working simulated loan lifecycle.
+
+Include:
+- Loan approval.
+- Simulated disbursement.
+- EMI calculation.
+- Monthly repayment schedule.
+- Simulated payment.
+- Receipt generation.
+- Outstanding balance.
+- Overdue status.
+- Loan completion.
+
+Prevent:
+- Duplicate payments.
+- Invalid payment amounts.
+- Payments above the outstanding balance.
+- Unauthorized repayment actions.
+
+Do not connect to real banking or transfer real money.
+
+==================================================
+25. NOTIFICATIONS
+==================================================
+
+Use Supabase Realtime.
+
+Borrower notifications:
+- Registration verified.
+- Application submitted.
+- Missing documents.
+- Verification completed.
+- AI assessment completed.
+- Lender decision.
+- EMI reminder.
+- Payment confirmation.
+
+Lender notifications:
+- New loan request.
+- Borrower document uploaded.
+- Admin approval.
+- Application update.
+- Repayment update.
+- Dispute.
+
+Admin notifications:
+- New lender request.
+- Suspicious account.
+- Duplicate application.
+- Missing verification.
+- Dispute.
+
+Auditor notifications:
+- New audit records.
+- Integrity alerts.
+- Available audit reports.
+
+==================================================
+26. COMPLETE END-TO-END TESTING
+==================================================
+
+Test the following workflow:
+
+1. Open the 3D welcome page.
+2. Enter TrustLend.
+3. View all four roles.
+4. Register a borrower.
+5. Verify email.
+6. Verify phone.
+7. Log in.
+8. Complete borrower profile.
+9. Apply for an education loan.
+10. Upload PDF and image documents.
+11. Detect missing documents.
+12. Upload missing documents.
+13. Submit application.
+14. Generate application ID.
+15. Run actual trained AI model.
+16. Display Explainable AI.
+17. Store encrypted documents in IPFS.
+18. Save CID in Supabase.
+19. Record important application evidence on blockchain.
+20. Log in as lender.
+21. Review the application.
+22. View AI analysis.
+23. Approve or reject.
+24. Notify borrower.
+25. Record the lender decision on blockchain.
+26. Simulate loan disbursement.
+27. Generate EMI schedule.
+28. Simulate repayment.
+29. Generate repayment receipt.
+30. Log in as admin.
+31. Review lender requests.
+32. Review suspicious accounts.
+33. Log in as auditor.
+34. Inspect all authorized records.
+35. Verify blockchain hashes.
+36. Demonstrate tamper detection.
+37. Download authorized documents and reports.
+38. Sign out.
+
+Test valid and invalid conditions.
+
+==================================================
+27. FINAL DELIVERY REQUIREMENTS
+==================================================
+
+Deliver:
+
+1. Complete TrustLend website.
+2. Complete frontend source code.
+3. Complete backend source code.
+4. Supabase schema and migrations.
+5. RLS policies.
+6. AI model training and prediction implementation.
+7. Explainable AI implementation.
+8. Solidity smart contracts.
+9. Hardhat tests.
+10. IPFS upload and retrieval implementation.
+11. All four role dashboards.
+12. Complete document management.
+13. Complete notification system.
+14. Automated tests.
+15. Project documentation.
+16. Environment variable example files.
+17. Demo credentials.
+18. Complete downloadable source ZIP.
+19. Setup and installation guide.
+20. Deployment guide.
+
+Before declaring the project complete:
+- Install dependencies.
+- Run database migrations.
+- Start frontend.
+- Start backend.
+- Test Supabase connection.
+- Test authentication.
+- Test role permissions.
+- Test file uploads.
+- Test IPFS integration.
+- Test AI prediction.
+- Test smart contract.
+- Test blockchain verification.
+- Test every dashboard.
+- Test downloads.
+- Fix errors.
+
+Do not mark an integration as completed unless it has actually been tested.
+
+==================================================
+FINAL EXPECTATION
+==================================================
+
+I want a complete working financial trust platform, not just a beautiful design.
+
+The website must have:
+- A premium 3D welcome experience.
+- Four separate role dashboards.
+- Complete registration and login.
+- Email and mobile verification.
+- Dynamic validation.
+- AI credit risk prediction.
+- Explainable AI.
+- AI Tutor.
+- Borrower and lender verification.
+- Duplicate account detection.
+- Loan application and tracking.
+- Lender request management.
+- Administrator verification.
+- Read-only auditor access.
+- Blockchain smart contracts.
+- IPFS document storage.
+- Simulated EMI repayment.
+- Notifications.
+- A Document Center in all four dashboards.
+- A Project Files page for the administrator.
+- Actual downloadable project source files and ZIP.
+- Complete database and backend connectivity.
+
+Build, connect, test and deliver the complete TrustLend application from beginning to end.
+
+Prioritize functional implementation, security, maintainable code, readable UI and a reliable end-to-end demonstration.

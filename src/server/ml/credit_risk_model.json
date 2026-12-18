@@ -1,0 +1,87 @@
+{
+  "model_name": "TrustLend L2-Regularized Logistic Regression",
+  "model_version": "1.0.0",
+  "training_runtime": "Python 3.11 (stdlib gradient descent with balanced class weights & z-score scaling)",
+  "trained_at": "2026-12-18T10:50:50.835615+00:00",
+  "dataset": {
+    "source": "synthetic_credit_data.csv",
+    "total_samples": 2400,
+    "train_samples": 1919,
+    "test_samples": 481,
+    "default_rate": 0.4238,
+    "protected_attributes_excluded": true,
+    "excluded_note": "Age, gender, caste, religion, marital status, and postal code are excluded from scoring."
+  },
+  "features": [
+    "monthly_income",
+    "monthly_expenses",
+    "existing_debt",
+    "debt_to_income_ratio",
+    "employment_duration_months",
+    "repayment_history_score",
+    "missed_payments",
+    "requested_loan_amount",
+    "loan_tenure_months"
+  ],
+  "scaler_mean": [
+    69719.823643,
+    33444.737196,
+    94134.890485,
+    0.656132,
+    49.022929,
+    75.410651,
+    0.912976,
+    809803.692236,
+    45.367379
+  ],
+  "scaler_std": [
+    44261.13033,
+    23310.361435,
+    155237.42284,
+    0.628246,
+    32.78635,
+    13.827025,
+    1.165437,
+    667515.939041,
+    35.415938
+  ],
+  "weights": [
+    -0.351127,
+    0.31161,
+    0.231601,
+    1.707782,
+    -0.327031,
+    -0.622592,
+    0.566138,
+    0.177284,
+    -0.562168
+  ],
+  "bias": 0.000977,
+  "global_feature_importance": {
+    "monthly_income": 0.0723,
+    "monthly_expenses": 0.0642,
+    "existing_debt": 0.0477,
+    "debt_to_income_ratio": 0.3516,
+    "employment_duration_months": 0.0673,
+    "repayment_history_score": 0.1282,
+    "missed_payments": 0.1166,
+    "requested_loan_amount": 0.0365,
+    "loan_tenure_months": 0.1157
+  },
+  "explainability_method": "Exact Linear SHAP (phi_i = w_i * (x_i - mu_i) / sigma_i, base_value = bias)",
+  "metrics": {
+    "threshold": 0.5,
+    "test_samples": 481,
+    "accuracy": 0.8441,
+    "precision": 0.8209,
+    "recall": 0.8088,
+    "f1_score": 0.8148,
+    "roc_auc": 0.9275,
+    "confusion_matrix": {
+      "true_negative": 241,
+      "false_positive": 36,
+      "false_negative": 39,
+      "true_positive": 165
+    }
+  }
+}

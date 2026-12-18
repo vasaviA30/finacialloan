@@ -1,0 +1,6 @@
+{
+  "name": "TrustLend",
+  "description": "AI-powered blockchain-based smart lending and financial trust platform developed by the Department of Computer Science and Engineering, Lakireddy Bali Reddy College of Engineering.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
